@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element db_object_id="3144018fb16203107f4431122dbf8078" label="Wish Item" max_length="40" name="x_snc_wishlist_wish_item" type="collection">
         <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
-        <element label="Item" mandatory="true" max_length="40" name="item" type="string"/>
+        <element display="true" label="Item" mandatory="true" max_length="40" name="item" type="string"/>
         <element label="Requester" mandatory="true" max_length="40" name="requester" type="string"/>
+        <element label="Quantity" max_length="40" name="quantity" type="integer"/>
+        <element label="URL" max_length="1024" name="url" type="url"/>
     </element>
 </database>
