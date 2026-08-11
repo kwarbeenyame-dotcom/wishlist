@@ -5,5 +5,6 @@
         <element label="Requester" mandatory="true" max_length="40" name="requester" type="string"/>
         <element label="Quantity" max_length="40" name="quantity" type="integer"/>
         <element label="URL" max_length="1024" name="url" type="url"/>
+        <element label="Display name" max_length="300" name="display_name" read_only="true" type="string"/>
     </element>
 </database>
