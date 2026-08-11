@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_alias">
+    <sys_alias action="DELETE">
+        <configuration_template/>
+        <connection_type>http_connection</connection_type>
+        <id>x_snc_wishlist.WishList</id>
+        <is_internal>false</is_internal>
+        <multiple_connections>false</multiple_connections>
+        <name>WishList</name>
+        <parent/>
+        <retry_policy display_value="Default HTTP Retry Policy">ef751ff07301330025d71afe2ff6a7f9</retry_policy>
+        <sys_class_name>sys_alias</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-11 08:47:13</sys_created_on>
+        <sys_id>55588543b1a203107f4431122dbf8058</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_wishlist.WishList</sys_name>
+        <sys_package display_value="WishList" source="x_snc_wishlist">62144d4fb16203107f4431122dbf80b1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WishList">62144d4fb16203107f4431122dbf80b1</sys_scope>
+        <sys_update_name>sys_alias_55588543b1a203107f4431122dbf8058</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-11 08:47:13</sys_updated_on>
+        <type>connection</type>
+    </sys_alias>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="WishList">62144d4fb16203107f4431122dbf80b1</application>
+        <file_path/>
+        <instance_id>42b9b87993628b10abcff0d56aba1020</instance_id>
+        <instance_name>nowlearning-nlinst04499528-5yt3w-0001</instance_name>
+        <name>sys_alias_55588543b1a203107f4431122dbf8058</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_alias"><sys_alias action="INSERT_OR_UPDATE"><configuration_template/><connection_type>http_connection</connection_type><id>x_snc_wishlist.WishList</id><is_internal>false</is_internal><multiple_connections>false</multiple_connections><name>WishList</name><parent/><retry_policy display_value="Default HTTP Retry Policy">ef751ff07301330025d71afe2ff6a7f9</retry_policy><sys_class_name>sys_alias</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-11 08:47:13</sys_created_on><sys_id>55588543b1a203107f4431122dbf8058</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_wishlist.WishList</sys_name><sys_package display_value="WishList" source="x_snc_wishlist">62144d4fb16203107f4431122dbf80b1</sys_package><sys_policy/><sys_scope display_value="WishList">62144d4fb16203107f4431122dbf80b1</sys_scope><sys_update_name>sys_alias_55588543b1a203107f4431122dbf8058</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-11 08:47:13</sys_updated_on><type>connection</type></sys_alias></record_update>]]></payload>
+        <payload_hash>1393266628</payload_hash>
+        <record_name>x_snc_wishlist.WishList</record_name>
+        <reverted_from/>
+        <source>2a144d4fb16203107f4431122dbf80b2</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-11 08:47:13</sys_created_on>
+        <sys_id>eb580943b1a203107f4431122dbf80ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ff0011fc80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-11 08:47:13</sys_updated_on>
+        <type>Connection &amp; Credential Aliases</type>
+        <update_guid>af5849038ea20310410bef0b3ed9e1a4</update_guid>
+        <update_guid_history>af5849038ea20310410bef0b3ed9e1a4:1393266628</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-11 09:03:48</sys_created_on>
+        <sys_db_object display_value="" name="sys_alias">sys_alias</sys_db_object>
+        <sys_id>6979f0d604b949189df077caf8aa0ee1</sys_id>
+        <sys_metadata>55588543b1a203107f4431122dbf8058</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_wishlist.WishList</sys_name>
+        <sys_package display_value="WishList" source="x_snc_wishlist">62144d4fb16203107f4431122dbf80b1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="WishList">62144d4fb16203107f4431122dbf80b1</sys_scope>
+        <sys_scope_delete display_value="">33030195600b482e91c0109f0a3b1924</sys_scope_delete>
+        <sys_update_name>sys_alias_55588543b1a203107f4431122dbf8058</sys_update_name>
+        <sys_update_version display_value="sys_alias_55588543b1a203107f4431122dbf8058">eb580943b1a203107f4431122dbf80ff</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-11 09:03:48</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

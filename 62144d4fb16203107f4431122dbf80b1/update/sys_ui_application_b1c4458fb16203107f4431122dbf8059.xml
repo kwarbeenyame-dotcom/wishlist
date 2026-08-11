@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_application">
+    <sys_ui_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <hint/>
+        <name>Wish Item</name>
+        <order/>
+        <roles>x_snc_wishlist.user</roles>
+        <sys_class_name>sys_ui_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-11 08:31:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b1c4458fb16203107f4431122dbf8059</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Wish Item</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="WishList" source="x_snc_wishlist">62144d4fb16203107f4431122dbf80b1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WishList">62144d4fb16203107f4431122dbf80b1</sys_scope>
+        <sys_update_name>sys_ui_application_b1c4458fb16203107f4431122dbf8059</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-11 08:31:31</sys_updated_on>
+    </sys_ui_application>
+</record_update>
